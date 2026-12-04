@@ -21,7 +21,7 @@ An interactive **Power BI** business intelligence solution backed by **SQL** and
 * 
 ## Important Points
 * **Top Revenue Driver:** **Clothing** leads all product categories in both total revenue (~$104K) and unit sales (~1,737 orders), followed by **Accessories** (~$74K revenue / ~1,240 orders)
-* **Subscription Opportunity:** Only **27%** of the customer base is currently subscribed, highlighting a strong growth opportunity for targeted loyalty and membership campaigns among the remaining **73%** of one-time or non-subscribed buyers[cite: 5].
+* **Subscription Opportunity:** Only **27%** of the customer base is currently subscribed, highlighting a strong growth opportunity for targeted loyalty and membership campaigns among the remaining **73%** of one-time or non-subscribed buyers
 * **High-Value Age Segments:** **Young Adults** generate the highest revenue (~$62K+) and transaction volume (~1,028 sales), closely followed by **Middle-aged** shoppers (~$59K+)
 * **Customer Satisfaction:** Overall product satisfaction remains steady at **3.75 / 5.00** across categories and demographics[cite: 5].
 
