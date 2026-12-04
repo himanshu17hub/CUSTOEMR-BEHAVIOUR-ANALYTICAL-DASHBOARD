@@ -15,15 +15,15 @@ An interactive **Power BI** business intelligence solution backed by **SQL** and
 
 ## Dataset
 * **Scope & Scale:** 3,900 retail customer transaction records[cite: 5].
-* **Customer Attributes:** Gender, Age Group (`Young Adult`, `Middle-aged`, `Adult`, `Senior`), and Subscription Status (`Yes` / `No`)[cite: 5].
+* **Customer Attributes:** Gender, Age Group (`Young Adult`, `Middle-aged`, `Adult`, `Senior`), and Subscription Status (`Yes` / `No`)
 * **Sales & Product Metrics:** Product Category (`Clothing`, `Accessories`, `Footwear`, `Outerwear`), Purchase Amount ($), Sales Count, Review Rating (1–5 scale), and Shipping Type
 * **Tech Stack & Data Pipeline:** Data cleaned, structured, and queried using **SQL** before modeling in **Power BI** with custom **DAX** measures for customer counts, average spend, rating aggregations, and percentage shares.
 * 
 ## Important Points
 * **Top Revenue Driver:** **Clothing** leads all product categories in both total revenue (~$104K) and unit sales (~1,737 orders), followed by **Accessories** (~$74K revenue / ~1,240 orders)
 * **Subscription Opportunity:** Only **27%** of the customer base is currently subscribed, highlighting a strong growth opportunity for targeted loyalty and membership campaigns among the remaining **73%** of one-time or non-subscribed buyers
-* **High-Value Age Segments:** **Young Adults** generate the highest revenue (~$62K+) and transaction volume (~1,028 sales), closely followed by **Middle-aged** shoppers (~$59K+)
-* **Customer Satisfaction:** Overall product satisfaction remains steady at **3.75 / 5.00** across categories and demographics[cite: 5].
+* **High-Value Age Segments:** **Young Adults** generate the highest revenue (~$62K+) and transaction volume (~1,028 sales),  closely followed by **Middle-aged** shoppers (~$59K+)
+* **Customer Satisfaction:** Overall product satisfaction remains steady at **3.75 / 5.00** across categories and demographics
 
 * 
 ## Conclusion
